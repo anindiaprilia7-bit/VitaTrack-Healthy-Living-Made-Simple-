@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>VitaTrack</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+  <header class="navbar">
+
+    <h2 class="logo">
+      VitaTrack
+    </h2>
+
+    <nav class="nav" id="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="activity.html">Activity</a>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+  <section class="hero">
+
+    <div class="left">
+
+      <small>Healthy Living Made Simple</small>
+
+      <h1>Stay Healthy <br> Every Day With <br>
+        <span>VitaTrack</span>
+      </h1>
+
+      <p>
+        Platform digital untuk membantu kamu memantau
+        pola hidup sehat mulai dari makanan, minum air,
+        olahraga, hingga aktivitas harian secara praktis.
+      </p>
+
+     <a href="tracker.html" class="btn">Start Now</a>
+
+    </div>
+
+    <div class="right">
+  </div>
+
+  </section>
+<section class="features">
+
+  <h2>Why Choose VitaTrack?</h2>
+
+  <p>
+    Semua kebutuhan hidup sehat dalam satu platform yang simple dan mudah digunakan.
+  </p>
+
+  <div class="feature-container">
+
+    <!-- Water Tracker -->
+    <div class="feature-card">
+
+      <img src="https://images.pexels.com/photos/416528/pexels-photo-416528.jpeg"
+      alt="Water Tracker">
+
+      <h3>Water Tracker</h3>
+
+      <p>
+        Pantau konsumsi air harian agar tubuh tetap sehat dan terhidrasi setiap saat.
+      </p>
+
+    </div>
+
+    <!-- Daily Exercise -->
+    <div class="feature-card">
+
+      <img src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg"
+       alt="Daily Exercise">
+      <h3>Daily Exercise</h3>
+
+      <p>
+        Catat aktivitas olahraga dan tingkatkan kebiasaan aktif setiap hari.
+      </p>
+
+    </div>
+
+    <!-- Healthy Food -->
+    <div class="feature-card">
+
+      <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg"
+      alt="Healthy Food">
+
+      <h3>Healthy Food</h3>
+
+      <p>
+        Monitor pola makan sehat untuk membantu menjaga energi dan kesehatan tubuh.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="cta-section">
+
+  <h1>Start Your Healthy Journey Today</h1>
+
+  <p>
+    Bangun kebiasaan sehat secara konsisten bersama VitaTrack.
+  </p>
+
+  <a href="tracker.html" class="join-btn">Join Now</a>
+
+</section>
+
+<section class="progress-section">
+
+  <div class="progress-text">
+
+    <span>Daily Progress</span>
+
+    <h2>
+      Monitor Your Healthy Habits Easily
+    </h2>
+
+    <p>
+      Pantau perkembangan gaya hidup sehatmu setiap hari dengan lebih praktis dan teratur.
+      Fitur Daily Progress membantu kamu mencatat berbagai kebiasaan sehat seperti minum air putih, olahraga, waktu tidur, pola makan, hingga aktivitas harian lainnya dalam satu tampilan yang sederhana, rapi, dan mudah dipahami.
+      Dengan visual progress yang nyaman dilihat, kamu bisa mengetahui sejauh mana target harian berhasil dicapai. Setiap aktivitas yang selesai akan tercatat otomatis sehingga memudahkanmu membangun rutinitas sehat secara konsisten.
+      Fitur ini juga membantu meningkatkan motivasi karena kamu dapat melihat perkembangan dari hari ke hari, menjaga kedisiplinan, serta mengevaluasi kebiasaan yang masih perlu diperbaiki agar hidup menjadi lebih sehat dan seimbang.
+    </p>
+
+  </div>
+
+   <div class="chart-box">
+   <canvas id="myChart"></canvas>
+  </div>
+
+  <div class="progress-cards">
+
+    <div class="progress-card">
+
+      <div class="progress-info">
+        <h3>Water Intake</h3>
+        <p>7/8 Glass</p>
+      </div>
+
+      <div class="bar">
+        <div class="fill water"></div>
+      </div>
+
+    </div>
+
+
+    <div class="progress-card">
+
+      <div class="progress-info">
+        <h3>Daily Workout</h3>
+        <p>80%</p>
+      </div>
+
+      <div class="bar">
+        <div class="fill workout"></div>
+      </div>
+
+    </div>
+
+
+    <div class="progress-card">
+
+      <div class="progress-info">
+        <h3>Healthy Food</h3>
+        <p>90%</p>
+      </div>
+
+      <div class="bar">
+        <div class="fill food"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="testimonial">
+
+  <div class="title">
+    <h2>What Users Say</h2>
+
+    <p>
+      Banyak pengguna mulai membangun kebiasaan
+      sehat bersama VitaTrack.
+    </p>
+  </div>
+
+
+  <div class="testimonial-container">
+
+  <!-- CARD 1 -->
+  <div class="testimonial-card">
+
+    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="user">
+
+    <h3>Claire</h3>
+
+    <span>College Student</span>
+
+    <p>
+      VitaTrack membantu aku jadi lebih rutin
+      minum air dan olahraga setiap hari.
+    </p>
+
+  </div>
+
+
+  <!-- CARD 2 -->
+  <div class="testimonial-card active-card">
+
+    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="user">
+
+    <h3>Ethan</h3>
+
+    <span>Fitness Beginner</span>
+
+    <p>
+      Desainnya simple dan tracking habit jadi
+      lebih mudah dipantau setiap hari.
+    </p>
+
+  </div>
+
+
+  <!-- CARD 3 -->
+  <div class="testimonial-card">
+
+    <img 
+    src="https://randomuser.me/api/portraits/women/68.jpg" 
+    alt="user">
+
+    <h3>Luna</h3>
+
+    <span>Healthy Lifestyle Enthusiast</span>
+
+    <p>
+      Aku suka karena semua aktivitas sehat bisa
+      dicatat dalam satu platform.
+    </p>
+
+  </div>
+
+</section>
+
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <h2>Meet The VitaTrack Team</h2>
+
+    <div class="social-icons">
+
+      <a href="#">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="#">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+
+      <a href="#">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+      <a href="#">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+
+    </div>
+
+    <h3>Subscribe Newsletter</h3>
+
+    <p>
+      Dapatkan tips hidup sehat dan update terbaru dari VitaTrack.
+    </p>
+
+    <div class="subscribe-box">
+
+      <input 
+      type="email" 
+      placeholder="Enter your email">
+
+      <button>Subscribe</button>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+
+    <div class="footer-brand">
+
+      <h2>VitaTrack</h2>
+
+      <p>
+        Platform digital untuk membantu memantau
+        pola hidup sehat dengan mudah dan modern.
+      </p>
+
+    </div>
+
+    <div class="footer-links">
+
+      <h3>Navigation</h3>
+
+      <a href="index.html">Home</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="activity.html">Activity</a>
+      <a href="nutrition.html">Nutrition</a>
+      <a href="contact.html">Contact</a>
+
+    </div>
+
+    <div class="footer-contact">
+
+      <h3>Contact</h3>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Mojokerto, Indonesia
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        +62 812 3456 7890
+      </p>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        vitatrack@gmail.com
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="copyright">
+
+    <p>
+      © 2026 VitaTrack. All Rights Reserved
+    </p>
+
+  </div>
+
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
